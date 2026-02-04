@@ -1,7 +1,5 @@
 package com.test.demo;
 
-import com.test.demo.TrafficLightController.TrafficLight;
-
 public class TrafficLightController {
 
 	// Define an enum for the traffic light states
@@ -57,6 +55,10 @@ public class TrafficLightController {
 	}
 
 	public void pause() {
+
+	}
+	
+	public void changeLightSeq() {
 
 	}
 }

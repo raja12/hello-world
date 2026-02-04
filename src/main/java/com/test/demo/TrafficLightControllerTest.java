@@ -19,10 +19,33 @@ public class TrafficLightControllerTest {
 	}
 
 	@Test
-	public void test() {
+	public void testStart() {
 		TrafficLightController controller  = new TrafficLightController();
 		controller.start();
-		
+	}
+	
+	@Test
+	public void testStop() {
+		TrafficLightController controller  = new TrafficLightController();
+		controller.stop();
+	}
+	
+	@Test
+	public void testPause() {
+		TrafficLightController controller  = new TrafficLightController();
+		controller.pause();
+	}
+	
+	@Test
+	public void testResume() {
+		TrafficLightController controller  = new TrafficLightController();
+		controller.resume();
+	}
+	
+	@Test
+	public void testChangeLightSeq() {
+		TrafficLightController controller  = new TrafficLightController();
+		controller.changeLightSeq();
 	}
 
 }
